@@ -23,3 +23,8 @@ npm run build
 ```
 
 Deploy only the `console/` directory on Vercel; never publish the repository root or private credentials. The original large Docker image archive, screenshot and local environment override were excluded.
+
+
+## Multi-page public workspace
+
+Public routes: `/`, `/requests/`, `/events/`, `/analytics/`, `/architecture/`. The request session is retained in session storage for this tab; analytics and JSON trace export are based on fictional requests.
